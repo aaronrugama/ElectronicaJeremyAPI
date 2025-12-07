@@ -1,0 +1,36 @@
+2025-12-04 08:59:57.0184|WARN|Microsoft.AspNetCore.Server.Kestrel|Overriding address(es) 'https://localhost:7223, http://localhost:5049'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-12-04 08:59:57.3807|INFO|Microsoft.Hosting.Lifetime|Now listening on: https://[::]:7223
+2025-12-04 08:59:57.3807|INFO|Microsoft.Hosting.Lifetime|Now listening on: http://[::]:5049
+2025-12-04 08:59:57.7084|INFO|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2025-12-04 08:59:57.7084|INFO|Microsoft.Hosting.Lifetime|Hosting environment: Development
+2025-12-04 08:59:57.7084|INFO|Microsoft.Hosting.Lifetime|Content root path: C:\Users\DELL\source\repos\SEMESTRAL\ElectronicaJeremyAPI\ElectronicaJeremyAPI
+2025-12-04 08:59:59.4872|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7223/swagger/index.html - - -
+2025-12-04 09:00:02.0449|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7223/_vs/browserLink - - -
+2025-12-04 09:00:02.0372|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7223/_framework/aspnetcore-browser-refresh.js - - -
+2025-12-04 09:00:02.1102|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7223/swagger/index.html - 200 - text/html;charset=utf-8 2682.7603ms
+2025-12-04 09:00:02.1258|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7223/_framework/aspnetcore-browser-refresh.js - 200 16525 application/javascript;+charset=utf-8 88.5888ms
+2025-12-04 09:00:03.6227|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7223/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 1577.7754ms
+2025-12-04 09:00:03.9074|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7223/swagger/v1/swagger.json - - -
+2025-12-04 09:00:03.9979|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7223/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 90.4703ms
+2025-12-04 09:00:28.0292|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 POST https://localhost:7223/api/Auth/login - application/json 66
+2025-12-04 09:00:28.0751|INFO|Microsoft.AspNetCore.Cors.Infrastructure.CorsMiddleware|No CORS policy found for the specified request.
+2025-12-04 09:00:28.0901|INFO|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executing endpoint 'ElectronicaJeremyAPI.Controllers.AuthController.Login (ElectronicaJeremyAPI)'
+2025-12-04 09:00:28.1747|INFO|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ElectronicaJeremyAPI.Models.Usuarios]] Login(ElectronicaJeremyAPI.Models.Credenciales) on controller ElectronicaJeremyAPI.Controllers.AuthController (ElectronicaJeremyAPI).
+2025-12-04 09:00:32.3639|INFO|AuthLogger|Intento de login: aaron@mail.com
+2025-12-04 09:00:38.4471|INFO|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (222ms) [Parameters=[@__credencial_correouser_0='?'], CommandType='Text', CommandTimeout='30']
+SELECT u.iduser, u.cedulauser, u.contrasenauser, u.correouser, u.direccionuser, u.estadouser, u.idrol, u.intentosuser, u.nombreuser
+FROM usuario AS u
+WHERE u.correouser = @__credencial_correouser_0
+LIMIT 1
+2025-12-04 09:00:39.1602|WARN|AuthLogger|Contraseña incorrecta para aaron@mail.com. Intento 1
+2025-12-04 09:00:39.4080|INFO|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (27ms) [Parameters=[@p1='?', @p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+UPDATE usuario SET intentosuser = @p0
+WHERE iduser = @p1;
+2025-12-04 09:00:39.4707|INFO|Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor|Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-12-04 09:00:39.5131|INFO|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action ElectronicaJeremyAPI.Controllers.AuthController.Login (ElectronicaJeremyAPI) in 11317.4177ms
+2025-12-04 09:00:39.5131|INFO|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executed endpoint 'ElectronicaJeremyAPI.Controllers.AuthController.Login (ElectronicaJeremyAPI)'
+2025-12-04 09:00:39.5568|INFO|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 POST https://localhost:7223/api/Auth/login - 401 - application/json;+charset=utf-8 11527.8672ms
+2025-12-04 09:16:15.1296|INFO|AuthLogger|Intento de login: user@example.com
+2025-12-04 09:16:19.0869|WARN|AuthLogger|Usuario NO encontrado: user@example.com
+2025-12-04 09:24:26.3635|INFO|file|Intento de login: user@example.com
+2025-12-04 09:24:34.1686|WARN|file|Usuario NO encontrado: user@example.com

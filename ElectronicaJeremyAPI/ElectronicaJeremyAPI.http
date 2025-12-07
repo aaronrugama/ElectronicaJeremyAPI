@@ -1,0 +1,6 @@
+@ElectronicaJeremyAPI_HostAddress = http://localhost:5049
+
+GET {{ElectronicaJeremyAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
